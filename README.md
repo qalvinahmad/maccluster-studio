@@ -6,6 +6,8 @@
 
 > First stage. Run end to end on Linux with the CPU build of MLX, not yet on a Mac.
 
+**[Live demo](https://maccluster-studio.vercel.app)**
+
 ## Features
 
 - Pair machines and score what each can do
